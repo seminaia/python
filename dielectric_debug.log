@@ -1,0 +1,30 @@
+2025-04-08 12:55:34,369 INFO: Starting dielectric tensor diagnostic
+2025-04-08 12:55:34,369 INFO: 
+=== PHASE 1: FILE SYSTEM CHECKS ===
+2025-04-08 12:55:34,369 INFO: Checking file: La2NiO4_bulk/Ionic/vasprun.xml.gz
+2025-04-08 12:55:34,369 DEBUG:   exists: False
+2025-04-08 12:55:34,369 DEBUG:   is_file: False
+2025-04-08 12:55:34,370 DEBUG:   readable: False
+2025-04-08 12:55:34,370 DEBUG:   size: 0
+2025-04-08 12:55:34,370 CRITICAL: Diagnostic failed with critical error!
+Traceback (most recent call last):
+  File "/home/soki/new_env/lib/python3.12/site-packages/mp_api/client/debugh.py", line 101, in main
+    check_file(config["ionic_path"])
+  File "/home/soki/new_env/lib/python3.12/site-packages/mp_api/client/debugh.py", line 34, in check_file
+    raise FileNotFoundError(f"File validation failed for {path}")
+FileNotFoundError: File validation failed for La2NiO4_bulk/Ionic/vasprun.xml.gz
+2025-04-14 11:53:00,191 INFO: Starting dielectric tensor diagnostic
+2025-04-14 11:53:00,191 INFO: 
+=== PHASE 1: FILE SYSTEM CHECKS ===
+2025-04-14 11:53:00,191 INFO: Checking file: La2NiO4_bulk/Ionic/vasprun.xml.gz
+2025-04-14 11:53:00,192 DEBUG:   exists: False
+2025-04-14 11:53:00,192 DEBUG:   is_file: False
+2025-04-14 11:53:00,192 DEBUG:   readable: False
+2025-04-14 11:53:00,192 DEBUG:   size: 0
+2025-04-14 11:53:00,192 CRITICAL: Diagnostic failed with critical error!
+Traceback (most recent call last):
+  File "/home/soki/new_env/lib/python3.12/site-packages/mp_api/client/debugh.py", line 101, in main
+    check_file(config["ionic_path"])
+  File "/home/soki/new_env/lib/python3.12/site-packages/mp_api/client/debugh.py", line 34, in check_file
+    raise FileNotFoundError(f"File validation failed for {path}")
+FileNotFoundError: File validation failed for La2NiO4_bulk/Ionic/vasprun.xml.gz

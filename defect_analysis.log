@@ -1,0 +1,957 @@
+2025-04-08 13:17:57,829 INFO: Output directories created at: La2NiO4_results
+2025-04-08 13:17:57,829 INFO: Loading dielectric tensors with minimal parsing
+2025-04-08 13:17:57,829 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 64, in validate_dielectric_tensors
+    ionic_vr = Vasprun(ionic_path,
+              ^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/new_env/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 332, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/new_env/lib/python3.12/site-packages/monty/io.py", line 99, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Ionic/vasprun.xml.gz'
+2025-04-08 13:17:57,832 CRITICAL: Dielectric processing failed, aborting analysis
+2025-04-08 13:19:03,886 INFO: Output directories created at: La2NiO4_results
+2025-04-08 13:19:03,886 INFO: Loading dielectric tensors with minimal parsing
+2025-04-08 13:19:03,886 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 64, in validate_dielectric_tensors
+    ionic_vr = Vasprun(ionic_path,
+              ^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/new_env/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 332, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/new_env/lib/python3.12/site-packages/monty/io.py", line 99, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Ionic/vasprun.xml.gz'
+2025-04-08 13:19:03,888 CRITICAL: Dielectric processing failed, aborting analysis
+2025-04-08 13:19:58,172 INFO: Output directories created at: La2NiO4_results
+2025-04-08 13:19:58,172 INFO: Loading dielectric tensors with minimal parsing
+2025-04-08 13:19:58,172 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 64, in validate_dielectric_tensors
+    ionic_vr = Vasprun(ionic_path,
+              ^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/new_env/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 332, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/new_env/lib/python3.12/site-packages/monty/io.py", line 99, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Ionic/vasprun.xml.gz'
+2025-04-08 13:19:58,174 CRITICAL: Dielectric processing failed, aborting analysis
+2025-04-08 13:38:17,689 INFO: Output directories created at: La2NiO4_results
+2025-04-08 13:38:17,690 INFO: Loading dielectric tensors with minimal parsing
+2025-04-08 13:38:17,690 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 62, in validate_dielectric_tensors
+    ionic_vr = Vasprun(ionic_path,
+              ^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/new_env/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 332, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/new_env/lib/python3.12/site-packages/monty/io.py", line 99, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Ionic/vasprun.xml.gz'
+2025-04-08 13:38:17,693 CRITICAL: Dielectric processing failed, aborting analysis
+2025-04-08 16:21:53,567 INFO: Output directories created at: La2NiO4_results
+2025-04-08 16:21:53,567 INFO: Loading dielectric tensors with minimal parsing
+2025-04-08 16:21:53,567 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 62, in validate_dielectric_tensors
+    ionic_vr = Vasprun(ionic_path,
+              ^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/new_env/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 332, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/new_env/lib/python3.12/site-packages/monty/io.py", line 99, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Ionic/vasprun.xml.gz'
+2025-04-08 16:21:53,571 CRITICAL: Dielectric processing failed, aborting analysis
+2025-04-08 16:22:39,725 INFO: Output directories created at: La2NiO4_results
+2025-04-08 16:22:39,725 INFO: Loading dielectric tensors with minimal parsing
+2025-04-08 16:22:39,725 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 62, in validate_dielectric_tensors
+    ionic_vr = Vasprun(ionic_path,
+              ^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/new_env/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 332, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/new_env/lib/python3.12/site-packages/monty/io.py", line 99, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Ionic/vasprun.xml.gz'
+2025-04-08 16:22:39,728 CRITICAL: Dielectric processing failed, aborting analysis
+2025-04-08 17:54:02,089 INFO: Output directories created at: La2NiO4_results
+2025-04-08 17:54:02,089 INFO: Loading dielectric tensors with minimal parsing
+2025-04-08 17:54:02,089 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 62, in validate_dielectric_tensors
+    ionic_vr = Vasprun(ionic_path,
+              ^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/new_env/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 332, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/new_env/lib/python3.12/site-packages/monty/io.py", line 99, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Ionic/vasprun.xml.gz'
+2025-04-08 17:54:02,092 CRITICAL: Dielectric processing failed, aborting analysis
+2025-04-10 10:16:43,454 INFO: Output directories created at: La2NiO4_results
+2025-04-10 10:16:43,454 INFO: Loading dielectric tensors with minimal parsing
+2025-04-10 10:16:43,455 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 62, in validate_dielectric_tensors
+    ionic_vr = Vasprun(ionic_path,
+              ^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 315, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/monty/io.py", line 102, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Ionic/vasprun.xml.gz'
+2025-04-10 10:16:43,460 CRITICAL: Dielectric processing failed, aborting analysis
+2025-04-15 09:04:37,862 INFO: Output directories created at: La2NiO4_results
+2025-04-15 09:04:37,863 INFO: Loading dielectric tensors with minimal parsing
+2025-04-15 09:04:37,863 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 65, in validate_dielectric_tensors
+    ionic_vr = Vasprun(ionic_path,
+              ^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/new_env/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 332, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/new_env/lib/python3.12/site-packages/monty/io.py", line 99, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Ionic/vasprun.xml.gz'
+2025-04-15 09:04:37,866 CRITICAL: Dielectric processing failed, aborting analysis
+2025-04-15 09:17:02,696 INFO: Output directories created at: La2NiO4_results
+2025-04-15 09:17:02,696 INFO: Loading dielectric tensors with minimal parsing
+2025-04-15 09:17:02,697 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 65, in validate_dielectric_tensors
+    ionic_vr = Vasprun(ionic_path,
+              ^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/new_env/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 332, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/new_env/lib/python3.12/site-packages/monty/io.py", line 99, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Ionic/vasprun.xml.gz'
+2025-04-15 09:17:02,699 CRITICAL: Dielectric processing failed, aborting analysis
+2025-04-24 15:36:06,116 CRITICAL: Dielectric processing failed: [Errno 2] No such file or directory: 'Nd2NiO4_bulk/Static_Dielectric/vasprun.xml'
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/debug.py", line 81, in <module>
+    dielectric_vr = Vasprun(static_path,
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/new_env/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 315, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/new_env/lib/python3.12/site-packages/monty/io.py", line 113, in zopen
+    return open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'Nd2NiO4_bulk/Static_Dielectric/vasprun.xml'
+2025-04-28 15:57:40,020 INFO: Output directories created at: La2NiO4_results
+2025-04-28 15:57:40,021 INFO: Loading dielectric tensors with minimal parsing
+2025-04-28 15:57:40,021 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 65, in validate_dielectric_tensors
+    dielectric_vr = Vasprun(dieletric_path,
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/new_env/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 315, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/new_env/lib/python3.12/site-packages/monty/io.py", line 99, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz'
+2025-04-28 15:57:40,024 CRITICAL: Dielectric processing failed, aborting analysis
+2025-04-28 18:41:56,825 INFO: Output directories created at: La2NiO4_results
+2025-04-28 18:41:56,830 INFO: Loading dielectric tensors with minimal parsing
+2025-04-28 18:41:56,831 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 65, in validate_dielectric_tensors
+    dielectric_vr = Vasprun(dieletric_path,
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 315, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/monty/io.py", line 102, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz'
+2025-04-28 18:41:56,835 CRITICAL: Dielectric processing failed, aborting analysis
+2025-05-02 16:12:19,440 INFO: Output directories created at: La2NiO4_results
+2025-05-02 16:12:19,440 INFO: Loading dielectric tensors with minimal parsing
+2025-05-02 16:12:19,440 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 66, in validate_dielectric_tensors
+    dielectric_vr = Vasprun(dieletric_path,
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 315, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/monty/io.py", line 102, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz'
+2025-05-02 16:12:19,444 CRITICAL: Dielectric processing failed, aborting analysis
+2025-05-07 10:20:20,251 INFO: Output directories created at: La2NiO4_results
+2025-05-07 10:20:20,251 INFO: Loading dielectric tensors with minimal parsing
+2025-05-07 10:20:20,251 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 66, in validate_dielectric_tensors
+    dielectric_vr = Vasprun(dieletric_path,
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/new_env/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 315, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/new_env/lib/python3.12/site-packages/monty/io.py", line 99, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz'
+2025-05-07 10:20:20,256 CRITICAL: Dielectric processing failed, aborting analysis
+2025-05-15 12:28:56,101 INFO: Output directories created at: La2NiO4_results
+2025-05-15 12:28:56,101 INFO: Loading dielectric tensors with minimal parsing
+2025-05-15 12:28:56,101 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 66, in validate_dielectric_tensors
+    dielectric_vr = Vasprun(dieletric_path,
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/envs/new_env/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 334, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/envs/new_env/lib/python3.12/site-packages/monty/io.py", line 102, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/envs/new_env/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/envs/new_env/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz'
+2025-05-15 12:28:56,105 CRITICAL: Dielectric processing failed, aborting analysis
+2025-05-18 17:09:08,711 INFO: Output directories created at: La2NiO4_results
+2025-05-18 17:09:08,712 INFO: Loading dielectric tensors with minimal parsing
+2025-05-18 17:09:08,712 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 66, in validate_dielectric_tensors
+    dielectric_vr = Vasprun(dieletric_path,
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 315, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/monty/io.py", line 102, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz'
+2025-05-18 17:09:08,717 CRITICAL: Dielectric processing failed, aborting analysis
+2025-05-19 11:35:19,507 INFO: Output directories created at: La2NiO4_results
+2025-05-19 11:35:19,508 INFO: Loading dielectric tensors with minimal parsing
+2025-05-19 11:35:19,508 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 66, in validate_dielectric_tensors
+    dielectric_vr = Vasprun(dieletric_path,
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 315, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/lib/python3.12/site-packages/monty/io.py", line 102, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz'
+2025-05-19 11:35:19,511 CRITICAL: Dielectric processing failed, aborting analysis
+2025-05-19 20:09:15,815 INFO: Output directories created at: La2NiO4_results
+2025-05-19 20:09:15,815 INFO: Loading dielectric tensors with minimal parsing
+2025-05-19 20:09:15,815 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 66, in validate_dielectric_tensors
+    dielectric_vr = Vasprun(dieletric_path,
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 315, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/monty/io.py", line 102, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz'
+2025-05-19 20:09:15,819 CRITICAL: Dielectric processing failed, aborting analysis
+2025-05-21 09:48:33,506 INFO: Output directories created at: La2NiO4_results
+2025-05-21 09:48:33,506 INFO: Loading dielectric tensors with minimal parsing
+2025-05-21 09:48:33,506 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 66, in validate_dielectric_tensors
+    dielectric_vr = Vasprun(dieletric_path,
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 315, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/lib/python3.12/site-packages/monty/io.py", line 102, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz'
+2025-05-21 09:48:33,509 CRITICAL: Dielectric processing failed, aborting analysis
+2025-05-22 06:06:30,309 INFO: Output directories created at: La2NiO4_results
+2025-05-22 06:06:30,309 INFO: Loading dielectric tensors with minimal parsing
+2025-05-22 06:06:30,309 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 66, in validate_dielectric_tensors
+    dielectric_vr = Vasprun(dieletric_path,
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 315, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/monty/io.py", line 102, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz'
+2025-05-22 06:06:30,319 CRITICAL: Dielectric processing failed, aborting analysis
+2025-05-22 08:54:02,251 INFO: Output directories created at: La2NiO4_results
+2025-05-22 08:54:02,251 INFO: Loading dielectric tensors with minimal parsing
+2025-05-22 08:54:02,252 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 66, in validate_dielectric_tensors
+    dielectric_vr = Vasprun(dieletric_path,
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 315, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/monty/io.py", line 102, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz'
+2025-05-22 08:54:02,255 CRITICAL: Dielectric processing failed, aborting analysis
+2025-05-22 09:18:10,952 INFO: Output directories created at: La2NiO4_results
+2025-05-22 09:18:10,953 INFO: Loading dielectric tensors with minimal parsing
+2025-05-22 09:18:10,953 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 66, in validate_dielectric_tensors
+    dielectric_vr = Vasprun(dieletric_path,
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 315, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/monty/io.py", line 102, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz'
+2025-05-22 09:18:10,966 CRITICAL: Dielectric processing failed, aborting analysis
+2025-05-23 18:41:44,912 INFO: Parsing dielectric tensor from La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz
+2025-05-23 18:41:44,912 ERROR: Dielectric tensor parsing failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/conc_plot.py", line 40, in parse_dielectric_tensor
+    vr = Vasprun(vasprun_path, parse_potcar_file=False)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 315, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/monty/io.py", line 102, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz'
+2025-05-24 00:05:57,630 INFO: Parsing dielectric tensor from La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz
+2025-05-24 00:05:57,631 ERROR: Dielectric tensor parsing failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/conc_plot.py", line 41, in parse_dielectric_tensor
+    vr = Vasprun(vasprun_path, parse_potcar_file=False)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 315, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/monty/io.py", line 102, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz'
+2025-05-24 12:10:39,845 INFO: Parsing dielectric tensor from La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz
+2025-05-24 12:10:39,845 ERROR: Dielectric tensor parsing failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/conc_plot.py", line 43, in parse_dielectric_tensor
+    vr = Vasprun(vasprun_path, parse_potcar_file=False)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 315, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/monty/io.py", line 102, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz'
+2025-05-28 13:42:30,615 INFO: Output directories created at: La2NiO4_results
+2025-05-28 13:42:30,616 INFO: Loading dielectric tensors with minimal parsing
+2025-05-28 13:42:30,616 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 68, in validate_dielectric_tensors
+    dielectric_vr = Vasprun(dieletric_path,
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 315, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/lib/python3.12/site-packages/monty/io.py", line 102, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz'
+2025-05-28 13:42:30,621 CRITICAL: Dielectric processing failed, aborting analysis
+2025-05-28 16:43:33,640 INFO: Output directories created at: La2NiO4_results
+2025-05-29 20:43:38,531 INFO: Output directories created at: La2NiO4_results
+2025-05-29 20:43:38,531 INFO: Loading dielectric tensors with minimal parsing
+2025-05-29 20:43:38,531 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 67, in validate_dielectric_tensors
+    dielectric_vr = Vasprun(dieletric_path,
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 315, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/monty/io.py", line 102, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz'
+2025-05-29 20:43:38,535 CRITICAL: Dielectric processing failed, aborting analysis
+2025-05-30 12:58:59,471 INFO: Output directories created at: La2NiO4_results
+2025-05-30 12:58:59,471 INFO: Loading dielectric tensors from La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz
+2025-05-30 12:58:59,471 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 67, in validate_dielectric_tensors
+    dielectric_vr = Vasprun(
+                    ^^^^^^^^
+  File "/home/soki/anaconda3/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 315, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/lib/python3.12/site-packages/monty/io.py", line 102, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz'
+2025-05-30 12:58:59,475 CRITICAL: Dielectric processing failed, aborting analysis
+2025-06-02 15:11:57,142 INFO: Output directories created at: La2NiO4_results
+2025-06-02 15:11:57,143 INFO: Loading dielectric tensors from La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz
+2025-06-02 15:11:57,143 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 67, in validate_dielectric_tensors
+    dielectric_vr = Vasprun(
+                    ^^^^^^^^
+  File "/home/soki/anaconda3/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 315, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/lib/python3.12/site-packages/monty/io.py", line 102, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz'
+2025-06-02 15:11:57,262 CRITICAL: Dielectric processing failed, aborting analysis
+2025-06-02 19:14:05,767 INFO: Output directories created at: La2NiO4_results
+2025-06-02 19:14:05,767 INFO: Loading dielectric tensors from La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz
+2025-06-02 19:14:05,767 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 67, in validate_dielectric_tensors
+    dielectric_vr = Vasprun(
+                    ^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 315, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/monty/io.py", line 102, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz'
+2025-06-02 19:14:05,770 CRITICAL: Dielectric processing failed, aborting analysis
+2025-06-02 21:39:06,101 INFO: Output directories created at: La2NiO4_results
+2025-06-02 21:39:06,102 INFO: Loading dielectric tensors from La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz
+2025-06-02 21:39:06,102 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 67, in validate_dielectric_tensors
+    dielectric_vr = Vasprun(
+                    ^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 315, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/monty/io.py", line 102, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz'
+2025-06-02 21:39:06,106 CRITICAL: Dielectric processing failed, aborting analysis
+2025-06-02 21:47:13,237 INFO: Output directories created at: La2NiO4_results
+2025-06-02 21:47:13,237 INFO: Loading dielectric tensors from La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz
+2025-06-02 21:47:13,237 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 67, in validate_dielectric_tensors
+    dielectric_vr = Vasprun(
+                    ^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 315, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/monty/io.py", line 102, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz'
+2025-06-02 21:47:13,240 CRITICAL: Dielectric processing failed, aborting analysis
+2025-06-03 00:50:23,361 INFO: Output directories created at: La2NiO4_results
+2025-06-03 00:50:23,361 INFO: Loading dielectric tensors from La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz
+2025-06-03 00:50:23,362 ERROR: Dielectric validation failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/ChemPot.py", line 67, in validate_dielectric_tensors
+    dielectric_vr = Vasprun(
+                    ^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 315, in __init__
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/monty/io.py", line 102, in zopen
+    return gzip.open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 61, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/gzip.py", line 192, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Static_Dielectric/vasprun.xml.gz'
+2025-06-03 00:50:23,365 CRITICAL: Dielectric processing failed, aborting analysis
+2025-06-06 16:44:02,118 INFO: Calculating chemical potentials
+2025-06-06 16:44:43,757 INFO: query=_all_fields=True
+2025-06-06 16:44:45,138 ERROR: Chemical potential analysis failed
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/debug.py", line 67, in <module>
+    cpa = CompetingPhasesAnalyzer(comp)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/lib/python3.12/site-packages/doped/chemical_potentials.py", line 1955, in __init__
+    self._from_vaspruns(path=entries, subfolder=subfolder, verbose=verbose, processes=processes)
+  File "/home/soki/anaconda3/lib/python3.12/site-packages/doped/chemical_potentials.py", line 2300, in _from_vaspruns
+    raise FileNotFoundError(
+FileNotFoundError: No vasprun files have been parsed, suggesting issues with parsing! Please check that folders and input parameters are in the correct format (see docstrings/tutorials).
+2025-06-10 23:36:05,868 WARNING: Skipping ['interstitials', 'vacancies'] - directory not found
+2025-06-10 23:36:05,873 ERROR: Failed to process ['interstitials', 'vacancies']: [Errno 2] No such file or directory: 'La2NiO4_results/chemical_potentials/chemical_potentials.json'
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/conc_Ef_T.py", line 107, in <module>
+    chempots = loadfn(chempot_file)
+               ^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/monty/serialization.py", line 74, in loadfn
+    with zopen(fn, mode="rt", encoding="utf-8") as fp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/soki_venv/lib/python3.12/site-packages/monty/io.py", line 116, in zopen
+    return open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_results/chemical_potentials/chemical_potentials.json'
+2025-06-12 12:43:19,477 WARNING: Skipping interstitials - directory not found
+2025-06-12 12:43:19,477 WARNING: Skipping vacancies - directory not found
+2025-06-12 12:44:20,616 WARNING: Skipping interstitials - directory not found
+2025-06-12 12:44:20,616 WARNING: Skipping vacancies - directory not found
+2025-06-12 12:44:39,118 WARNING: Skipping interstitials - directory not found
+2025-06-12 12:44:39,118 WARNING: Skipping vacancies - directory not found
+2025-06-12 19:35:38,513 WARNING: Skipping interstitials - directory not found
+2025-06-12 19:35:38,513 WARNING: Skipping vacancies - directory not found
+2025-06-30 11:45:42,089 ERROR: Analysis failed: [Errno 2] No such file or directory: 'La2NiO4_results/chemical_potentials/chemical_potentials.json'
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/cond_conc.py", line 285, in <module>
+    main()
+  File "/home/soki/Dropbox/8-Soki/python/cond_conc.py", line 127, in main
+    chempots_all = loadfn(chempot_file)
+                   ^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/lib/python3.12/site-packages/monty/serialization.py", line 74, in loadfn
+    with zopen(fn, mode="rt", encoding="utf-8") as fp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/lib/python3.12/site-packages/monty/io.py", line 116, in zopen
+    return open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_results/chemical_potentials/chemical_potentials.json'
+2025-06-30 13:41:50,442 ERROR: Analysis failed: [Errno 2] No such file or directory: 'La2NiO4_results/chemical_potentials/chemical_potentials.json'
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/cond_conc.py", line 285, in <module>
+    main()
+  File "/home/soki/Dropbox/8-Soki/python/cond_conc.py", line 127, in main
+    chempots_all = loadfn(chempot_file)
+                   ^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/lib/python3.12/site-packages/monty/serialization.py", line 74, in loadfn
+    with zopen(fn, mode="rt", encoding="utf-8") as fp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/lib/python3.12/site-packages/monty/io.py", line 116, in zopen
+    return open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_results/chemical_potentials/chemical_potentials.json'
+2025-07-02 11:38:39,650 ERROR: Analysis failed: [Errno 2] No such file or directory: 'La2NiO4_results/chemical_potentials/chemical_potentials.json'
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/cond_conc.py", line 275, in <module>
+    main()
+  File "/home/soki/Dropbox/8-Soki/python/cond_conc.py", line 122, in main
+    chempots_all = loadfn(chempot_file)
+                   ^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/lib/python3.12/site-packages/monty/serialization.py", line 74, in loadfn
+    with zopen(fn, mode="rt", encoding="utf-8") as fp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/anaconda3/lib/python3.12/site-packages/monty/io.py", line 116, in zopen
+    return open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_results/chemical_potentials/chemical_potentials.json'
+2025-07-21 12:17:02,539 ERROR: Analysis failed: [Errno 2] No such file or directory: 'La2NiO4_results/chemical_potentials/chemical_potentials.json'
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/cond_conc.py", line 275, in <module>
+    main()
+  File "/home/soki/Dropbox/8-Soki/python/cond_conc.py", line 122, in main
+    chempots_all = loadfn(chempot_file)
+                   ^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/base/lib/python3.12/site-packages/monty/serialization.py", line 74, in loadfn
+    with zopen(fn, mode="rt", encoding="utf-8") as fp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/base/lib/python3.12/site-packages/monty/io.py", line 116, in zopen
+    return open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_results/chemical_potentials/chemical_potentials.json'
+2025-08-07 21:56:34,080 INFO: Starting defect analysis for La2NiO4
+2025-08-07 21:56:34,081 INFO: Processing dielectric tensors from La2NiO4_bulk/Supercell_static/OUTCAR
+2025-08-07 21:56:34,082 ERROR: Dielectric extraction failed: [Errno 2] No such file or directory: 'La2NiO4_bulk/Supercell_static/OUTCAR'
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/defect_form.py", line 76, in validate_dielectric_tensors
+    outcar = Outcar(outcar_path)
+  File "/home/soki/miniconda3/lib/python3.13/site-packages/pymatgen/io/vasp/outputs.py", line 2078, in __init__
+    for line in reverse_readfile(self.filename):
+                ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/home/soki/miniconda3/lib/python3.13/site-packages/monty/io.py", line 190, in reverse_readfile
+    l_end = _get_line_ending(filename)
+  File "/home/soki/miniconda3/lib/python3.13/site-packages/monty/io.py", line 147, in _get_line_ending
+    with zopen(file, mode="rb") as f:
+         ~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/soki/miniconda3/lib/python3.13/site-packages/monty/io.py", line 116, in zopen
+    return open(filename, mode, **kwargs)
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Supercell_static/OUTCAR'
+2025-08-07 21:56:34,088 ERROR: Dielectric processing failed. Aborting analysis.
+2025-08-11 12:37:37,758 INFO: Starting defect analysis for La2NiO4
+2025-08-11 12:37:37,762 INFO: Processing dielectric tensors from La2NiO4_bulk\Static_Dielectric\OUTCAR
+2025-08-11 12:37:37,764 ERROR: Dielectric extraction failed: [Errno 2] No such file or directory: 'La2NiO4_bulk\\Static_Dielectric\\OUTCAR'
+Traceback (most recent call last):
+  File "c:\Users\ssem\Dropbox\8-Soki\python\defect_form.py", line 76, in validate_dielectric_tensors
+    outcar = Outcar(outcar_path)
+  File "C:\Users\ssem\AppData\Local\miniconda3\Lib\site-packages\pymatgen\io\vasp\outputs.py", line 2078, in __init__
+    for line in reverse_readfile(self.filename):
+                ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ssem\AppData\Local\miniconda3\Lib\site-packages\monty\io.py", line 190, in reverse_readfile
+    l_end = _get_line_ending(filename)
+  File "C:\Users\ssem\AppData\Local\miniconda3\Lib\site-packages\monty\io.py", line 147, in _get_line_ending
+    with zopen(file, mode="rb") as f:
+         ~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\ssem\AppData\Local\miniconda3\Lib\site-packages\monty\io.py", line 116, in zopen
+    return open(filename, mode, **kwargs)
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk\\Static_Dielectric\\OUTCAR'
+2025-08-11 12:37:37,828 ERROR: Dielectric processing failed. Aborting analysis.
+2025-08-18 08:30:22,671 INFO: Starting defect analysis for La2NiO4
+2025-08-18 08:30:22,672 INFO: Processing dielectric tensors from La2NiO4_bulk/Static_Dielectric/OUTCAR
+2025-08-18 08:30:22,673 ERROR: Dielectric extraction failed: [Errno 2] No such file or directory: 'La2NiO4_bulk/Static_Dielectric/OUTCAR'
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/defect_form.py", line 77, in validate_dielectric_tensors
+    outcar = Outcar(outcar_path)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/miniconda3/envs/newenv/lib/python3.12/site-packages/pymatgen/io/vasp/outputs.py", line 2078, in __init__
+    for line in reverse_readfile(self.filename):
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/miniconda3/envs/newenv/lib/python3.12/site-packages/monty/io.py", line 190, in reverse_readfile
+    l_end = _get_line_ending(filename)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/miniconda3/envs/newenv/lib/python3.12/site-packages/monty/io.py", line 147, in _get_line_ending
+    with zopen(file, mode="rb") as f:
+         ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/miniconda3/envs/newenv/lib/python3.12/site-packages/monty/io.py", line 116, in zopen
+    return open(filename, mode, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/Static_Dielectric/OUTCAR'
+2025-08-18 08:30:22,676 ERROR: Dielectric processing failed. Aborting analysis.
+2025-08-29 18:04:57,651 WARNING: No entries available for phase diagram plotting
+2025-08-29 18:04:57,657 WARNING: No entries to process
+2025-09-22 20:45:51,237 ERROR: Analysis failed: [Errno 2] No such file or directory: 'La2NiO4_results/chemical_potentials/chemical_potentials.json'
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/cond_conc.py", line 167, in <module>
+    main()
+  File "/home/soki/Dropbox/8-Soki/python/cond_conc.py", line 141, in main
+    chempots_all = loadfn(chempot_file)
+  File "/home/soki/miniconda3/envs/myenv/lib/python3.9/site-packages/monty/serialization.py", line 74, in loadfn
+    with zopen(fn, mode="rt", encoding="utf-8") as fp:
+  File "/home/soki/miniconda3/envs/myenv/lib/python3.9/site-packages/monty/io.py", line 116, in zopen
+    return open(filename, mode, **kwargs)
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_results/chemical_potentials/chemical_potentials.json'
+2025-10-22 23:51:28,300 INFO: Starting defect analysis for La2NiO4
+2025-10-23 01:53:54,312 INFO: Starting defect analysis for La2NiO4
+2025-10-23 10:45:42,801 INFO: Starting defect analysis for La2NiO4
+2025-11-18 09:42:29,495 INFO: Starting defect analysis for La2NiO4
+2025-11-18 23:09:22,846 INFO: Starting defect analysis for La2NiO4
+2025-11-18 23:09:22,848 ERROR: Failed to load JSON chemical potentials: [Errno 2] No such file or directory: 'La2NiO4_results/chemical_potentials3/chemical_potentials.json'
+2025-11-18 23:09:22,848 INFO: Falling back to hardcoded set1
+2025-11-18 23:09:22,848 INFO: Using set1 chemical potentials
+2025-11-18 23:09:22,848 INFO: Processing dielectric tensors from La2NiO4_bulk/phonopy_FC/dfpt/OUTCAR
+2025-11-18 23:09:22,849 ERROR: Dielectric extraction failed: LEPSILON OUTCAR could not be parsed.
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/defect_form_plot.py", line 71, in read_lepsilon
+    micro_pyawk(self.filename, search, self)
+  File "/home/soki/miniconda3/envs/myenv/lib/python3.9/site-packages/pymatgen/util/io_utils.py", line 77, in micro_pyawk
+    with zopen(filename, mode="rt") as file:
+  File "/home/soki/miniconda3/envs/myenv/lib/python3.9/site-packages/monty/io.py", line 116, in zopen
+    return open(filename, mode, **kwargs)
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/phonopy_FC/dfpt/OUTCAR'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/defect_form_plot.py", line 169, in validate_dielectric_tensors
+    born, static, piezo = outcar.read_lepsilon()
+  File "/home/soki/Dropbox/8-Soki/python/defect_form_plot.py", line 75, in read_lepsilon
+    raise RuntimeError("LEPSILON OUTCAR could not be parsed.") from exc
+RuntimeError: LEPSILON OUTCAR could not be parsed.
+2025-11-18 23:09:22,850 ERROR: Dielectric processing failed. Aborting analysis.
+2025-11-19 13:12:55,488 INFO: Starting defect analysis for La2NiO4
+2025-11-21 10:26:32,031 INFO: Starting defect analysis for La2NiO4
+2025-11-23 07:07:36,044 INFO: Starting defect analysis for La2NiO4
+2025-11-23 13:48:19,356 INFO: Starting defect analysis for La2NiO4
+2025-11-23 13:48:27,768 INFO: Starting defect analysis for La2NiO4
+2025-11-24 09:10:18,046 INFO: Starting defect analysis for La2NiO4
+2025-11-25 17:35:03,523 INFO: Starting defect analysis for La2NiO4
+2025-11-25 22:49:44,929 INFO: Starting defect analysis for La2NiO4
+2025-11-26 08:43:35,322 INFO: Starting defect analysis for La2NiO4
+2025-11-26 09:21:45,101 INFO: Starting defect analysis for La2NiO4
+2025-11-26 14:07:36,327 INFO: Starting defect analysis for La2NiO4
+2025-12-01 20:52:39,787 INFO: Starting defect analysis for La2NiO4
+2025-12-03 11:07:55,783 INFO: Starting defect analysis for La2NiO4
+2025-12-09 21:20:57,147 INFO: Starting defect analysis for La2NiO4
+2025-12-09 21:20:57,147 INFO: Processing dielectric tensors from La2NiO4_bulk/phonopy_FC/dfpt/OUTCAR
+2025-12-09 21:20:57,149 ERROR: Dielectric extraction failed: LEPSILON OUTCAR could not be parsed.
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/defect_form.py", line 196, in read_lepsilon
+    micro_pyawk(self.filename, search, self)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/miniconda3/lib/python3.13/site-packages/pymatgen/util/io_utils.py", line 98, in micro_pyawk
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/miniconda3/lib/python3.13/site-packages/monty/io.py", line 116, in zopen
+    return open(filename, mode, **kwargs)
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_bulk/phonopy_FC/dfpt/OUTCAR'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/defect_form.py", line 341, in validate_dielectric_tensors
+    born, static, piezo = outcar.read_lepsilon()
+                          ~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/soki/Dropbox/8-Soki/python/defect_form.py", line 204, in read_lepsilon
+    raise RuntimeError("LEPSILON OUTCAR could not be parsed.") from exc
+RuntimeError: LEPSILON OUTCAR could not be parsed.
+2025-12-09 21:20:57,153 ERROR: Dielectric processing failed. Aborting analysis.
+2025-12-10 09:50:15,969 INFO: Starting defect analysis for La2NiO4
+2025-12-10 20:14:07,960 INFO: Starting defect analysis for La2NiO4
+2025-12-10 20:15:34,222 INFO: Starting defect analysis for La2NiO4
+2025-12-11 10:11:36,723 INFO: Starting defect analysis for La2NiO4
+2025-12-11 10:30:41,976 INFO: Starting defect analysis for La2NiO4
+2025-12-15 08:55:25,663 INFO: Starting defect analysis for La2NiO4
+2025-12-16 09:34:24,884 INFO: Starting defect analysis for La2NiO4
+2025-12-18 11:16:37,588 INFO: Starting defect analysis for La2NiO4
+2025-12-18 14:19:28,567 INFO: Starting defect analysis for La2NiO4
+2025-12-18 15:48:42,322 INFO: Starting defect analysis for La2NiO4
+2026-01-12 11:20:49,878 INFO: Starting defect analysis for La2NiO4
+2026-01-22 15:57:03,855 INFO: Processing dielectric tensors from La2NiO4_defects3/bulk/vib/dfpt/OUTCAR
+2026-01-22 15:57:03,858 ERROR: Dielectric extraction failed: LEPSILON OUTCAR could not be parsed.
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/defect_U.py", line 182, in read_lepsilon
+    micro_pyawk(self.filename, search, self)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/miniconda3/lib/python3.13/site-packages/pymatgen/util/io_utils.py", line 98, in micro_pyawk
+    with zopen(filename, mode="rt", encoding="utf-8") as file:
+         ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/soki/miniconda3/lib/python3.13/site-packages/monty/io.py", line 116, in zopen
+    return open(filename, mode, **kwargs)
+FileNotFoundError: [Errno 2] No such file or directory: 'La2NiO4_defects3/bulk/vib/dfpt/OUTCAR'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/soki/Dropbox/8-Soki/python/defect_U.py", line 315, in validate_dielectric_tensors
+    born, static, piezo = outcar.read_lepsilon()
+                          ~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/soki/Dropbox/8-Soki/python/defect_U.py", line 190, in read_lepsilon
+    raise RuntimeError("LEPSILON OUTCAR could not be parsed.") from exc
+RuntimeError: LEPSILON OUTCAR could not be parsed.
